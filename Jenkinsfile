@@ -6,6 +6,9 @@ pipeline {
     timeout(time: 15, unit: 'MINUTES')
     buildDiscarder(logRotator(numToKeepStr: '10'))
   }
+  triggers{
+    githubPush()
+  }
   tools {
     nodejs "NodeJS-22"
   }
