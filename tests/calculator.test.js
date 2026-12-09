@@ -11,3 +11,12 @@ test("multiplies 2 * 3 to equal 6", () => {
 test("multiplies 0 * 5 to equal 0", () => {
   expect(multiply(0, 5)).toBe(0);
 });
+
+test("adds -1 + -1 to equal -2", () => {
+  expect(add(-1, -1)).toBe(-2);
+});
+
+test("divides 6 / 2 to equal 3", () => {
+  const { divide } = require("../src/calculator");
+  expect(divide(6, 2)).toBe(3);
+});
