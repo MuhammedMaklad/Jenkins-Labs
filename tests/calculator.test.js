@@ -20,3 +20,8 @@ test("divides 6 / 2 to equal 3", () => {
   const { divide } = require("../src/calculator");
   expect(divide(6, 2)).toBe(3);
 });
+
+test("divides 5 / 0 to throw an error", () => {
+  const { divide } = require("../src/calculator");
+  expect(() => divide(5, 0)).toThrow("Cannot divide by zero");
+});
